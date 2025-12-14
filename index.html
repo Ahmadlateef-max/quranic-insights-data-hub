@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quranic Insights Premium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Gulzar&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Amiri:wght@400;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'nastaliq': ['"Noto Nastaliq Urdu"', 'serif'],
+              'amiri': ['"Amiri"', 'serif'],
+              'arabic': ['"Scheherazade New"', 'serif'],
+              'gulzar': ['"Gulzar"', 'serif'],
+            },
+            colors: {
+              'islamic-gold': '#D4AF37',
+              'islamic-gold-light': '#F4E7BD',
+              'islamic-gold-dark': '#aa8c2c',
+              'deep-emerald': '#042f2e',
+              'emerald-light': '#115e59',
+              'cream': '#FDFBF7',
+              'parchment': '#f3f0e6',
+              'paper': '#ffffff'
+            },
+            backgroundImage: {
+              'pattern': "url('https://www.transparenttextures.com/patterns/arabesque.png')",
+              'gradient-gold': 'linear-gradient(135deg, #D4AF37 0%, #F4E7BD 50%, #aa8c2c 100%)',
+              'gradient-emerald': 'linear-gradient(135deg, #042f2e 0%, #115e59 100%)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f3f0e6; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #D4AF37; 
+        border-radius: 3px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #aa8c2c; 
+      }
+
+      /* Print Styles */
+      @media print {
+        body {
+          background-color: white;
+          color: black;
+        }
+        .no-print {
+          display: none !important;
+        }
+        .page-break {
+          page-break-before: always;
+        }
+        .print-full-width {
+          width: 100% !important;
+          max-width: 100% !important;
+          margin: 0 !important;
+          padding: 0 !important;
+        }
+        /* Hide scrollbars in print */
+        ::-webkit-scrollbar {
+          display: none;
+        }
+      }
+      
+      .glass-effect {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "recharts": "https://esm.sh/recharts@^3.5.1",
+    "lucide-react": "https://esm.sh/lucide-react@^0.561.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-parchment text-gray-800 font-nastaliq antialiased selection:bg-islamic-gold selection:text-white overflow-hidden">
+    <div id="root" class="h-screen flex flex-col"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
